@@ -1,0 +1,7 @@
+services:
+  pwn:
+    build: .
+    volumes:
+      - /:/host
+    ports:
+      - "80"
